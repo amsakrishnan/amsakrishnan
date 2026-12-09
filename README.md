@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Amsa 👋
 
-<!--
-**amsakrishnan/amsakrishnan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in **supply chain planning** at GE Appliances and build **AI agents** for the planning problems I live with every day — Oracle EBS R12, ASCP/VCP, forecasts, ATP, planned orders.
 
-Here are some ideas to get you started:
+I write about where planning and AI meet at **[amsakrishnan.github.io](https://amsakrishnan.github.io)** — short, specific posts about what I built and what I learned.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **VCP Code Companion** — an AI coding agent for Oracle R12 VCP/ASCP development, grounded in the planning data model
+- **Exception-to-Action Copilot** — turns planning exceptions into prioritized, explained actions
+- **Predicted OTIF** — early backorder warning read from the ASCP ATP plan
+- **ERP interface monitor** — daily Oracle EBS health checks posted to Teams
+
+## Currently
+
+- 🔭 Building planning agents and writing them up as I go
+- 🌱 Going deeper on agent engineering: grounding, evals, adoption
+- 💬 Ask me about Oracle ASCP/VCP, supply chain planning, or putting AI agents into real operations
+
+## Find me
+
+[Website](https://amsakrishnan.github.io) · [LinkedIn](https://www.linkedin.com/in/amsakrishnan/) · amsakrishnan@gmail.com
